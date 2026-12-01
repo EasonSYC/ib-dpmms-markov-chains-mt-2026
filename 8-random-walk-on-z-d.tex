@@ -119,9 +119,9 @@ Suppose \(n = 3m\). Then simple calculation will show that
 \]
 and hence
 \[
-    p_{00} \pqty{n} \leq \binom{2n}{n} \binom{n}{m, m, m} \pqty{\frac{1}{2}}^{2n} \pqty{\frac{1}{3}}^{n} \sum_{i + j + k = n} \binom{n}{i, j, k} \pqty{\frac{1}{3}}^{n},
+    p_{00} \pqty{2n} \leq \binom{2n}{n} \binom{n}{m, m, m} \pqty{\frac{1}{2}}^{2n} \pqty{\frac{1}{3}}^{n} \sum_{i + j + k = n} \binom{n}{i, j, k} \pqty{\frac{1}{3}}^{n},
 \]
-but not that the sum is \(1\), since this is the multinomial expansion of \(\pqty{\frac{1}{3} + \frac{1}{3} + \frac{1}{3}}^n\). By Stirling approximation, the term before the sum is asymptotic to \(\flatfrac{c}{n^{\flatfrac{3}{2}}}\) for some constant \(c > 0\), and hence
+but note that the sum is \(1\), since this is the multinomial expansion of \(\pqty{\frac{1}{3} + \frac{1}{3} + \frac{1}{3}}^n\). By Stirling approximation, the term before the sum is asymptotic to \(\flatfrac{c}{n^{\flatfrac{3}{2}}}\) for some constant \(c > 0\), and hence
 \[
     \sum_{m \geq 0} p_{00}\pqty{6m} < \infty,
 \]
